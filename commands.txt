@@ -1,0 +1,52 @@
+## Commands Used
+
+### 1. Install UFW
+sudo apt update  
+sudo apt install ufw  
+
+---
+
+### 2. Enable Firewall
+sudo ufw enable  
+
+---
+
+### 3. Check Firewall Status
+sudo ufw status  
+sudo ufw status verbose  
+sudo ufw status numbered  
+
+---
+
+### 4. Block Telnet Port (23)
+sudo ufw deny 23  
+
+---
+
+### 5. Verify Rule Applied
+sudo ufw status numbered  
+
+---
+
+### 6. Test Blocked Port
+telnet localhost 23  
+
+---
+
+### 7. Allow SSH Port (22)
+sudo ufw allow 22  
+
+---
+
+### 8. Start SSH Service
+sudo systemctl start ssh  
+
+---
+
+### 9. Test SSH Connection
+ssh localhost  
+
+---
+
+### 10. Remove Firewall Rule (Cleanup)
+sudo ufw delete deny 23  
